@@ -1,4 +1,4 @@
-![](https://pixabay.com/static/uploads/photo/2015/10/11/21/04/earbuds-983069_960_720.jpg)
+![](http://i.imgur.com/YxGKnm8.jpg)
 <br>
 > In order to truly understand the headphone jack, we tried to emulate its existing functions - Open Google Voice, Start/stop song, change song, listen to radio, Snap a photo.
 
