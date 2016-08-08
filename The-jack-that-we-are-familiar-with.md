@@ -3,7 +3,7 @@ In order to truly understand the headphone jack, we tried to emulate its existin
 
                                                  Setup
 ## Open Google Voice
-Short the ground and the mic( in TRRS type ) / Left(or)right ( in TRS type ). After a second of the shorting the google voice opens up in the phone.
+Short the ground and the mic( in TRRS type ) / Left(or)right ( in TRS type ). After a second of the shorting the google voice opens up in the phone.<br>
 Once the google voice opened up, we wanted to emulate the act of someone googling for something. YouTube has lots of videos of people using the Google voice like https://www.youtube.com/watch?v=2vT0AWDq3DE 
 The command “How is the weather today?” was sent from the Youtube video playing on the computer to the phone. And the phone was able to recognise it accurately.
 Video demo: 
