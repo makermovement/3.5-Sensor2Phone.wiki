@@ -46,6 +46,7 @@ In certain headphones, there is an option to change the volume from the headphon
 *”Take a picture” on Google voice can also be used to take a picture if one is interested.
 Android Documentation
 Later, we referred to the Android documentation to find the inclusion of many resistances for the various resistances. 
-                                                         
+![](http://i.imgur.com/v5orTXu.png)
+<br>
                                     Wired audio headset specification
  
