@@ -1,9 +1,11 @@
 ![](https://pixabay.com/static/uploads/photo/2015/10/11/21/04/earbuds-983069_960_720.jpg)
 <br>
+> In order to truly understand the headphone jack, we tried to emulate its existing functions - Open Google Voice, Start/stop song, change song, listen to radio, Snap a photo.
 
-In order to truly understand the headphone jack, we tried to emulate its existing functions - Open Google Voice, Start/stop song, change song, listen to radio, Snap a photo.
+![](http://i.imgur.com/hNIHYfl.jpg)
+<br>
 
-                                                 Setup
+                                     Setup
 ## Open Google Voice
 Short the ground and the mic( in TRRS type ) / Left(or)right ( in TRS type ). After a second of the shorting the google voice opens up in the phone.<br>
 Once the google voice opened up, we wanted to emulate the act of someone googling for something. YouTube has lots of videos of people using the Google voice like https://www.youtube.com/watch?v=2vT0AWDq3DE 
