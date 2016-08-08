@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/YxGKnm8.jpg)
 <br>
-> In order to truly understand the headphone jack, we tried to emulate its existing functions - Open Google Voice, Start/stop song, change song, listen to radio, Snap a photo.
+In order to truly understand the headphone jack, we tried to emulate its existing functions - Open Google Voice, Start/stop song, change song, listen to radio, Snap a photo.
 
 ![](http://i.imgur.com/hNIHYfl.jpg)
 <br>
