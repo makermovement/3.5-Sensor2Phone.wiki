@@ -39,6 +39,7 @@ Yes you can connect them too between mic and the ground. You might need an addit
 
 #### Video Demo: 
 https://www.youtube.com/watch?v=_G2n6kHw8qo (IR Blaster + receiver  ) <br>
+https://www.youtube.com/watch?v=nkdH6YyFmIY (IR wireless music )<br>
 
 
 ## Vibration Motor
