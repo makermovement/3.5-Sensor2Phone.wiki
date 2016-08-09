@@ -1,6 +1,9 @@
 Here we explore ways to use the TRRS pin of the audio jack to connect sensors to the phone.
 <br>
+## LED 
+![](https://lh5.googleusercontent.com/-kd0an8q07pw/V6n8ea3cjOI/AAAAAAAAAQI/tmx2coGhUdQLhqZzULTLBg9EdZ5v5duqwCL0B/w1033-h581-no/2016-08-09.jpg)
 
+#### Video Demo :
 ## LDR
 It can be taken in via the astable mode of the timer circuit and the resistance variation is converted to frequency variation. In the same way you can measure any other resistance based measurements.
 <br> 
@@ -40,6 +43,8 @@ Yes you can connect them too between mic and the ground. You might need an addit
 <br>
 
 ## IR Sensor
+
+![](https://lh5.googleusercontent.com/-yJ3Nw5JtHBc/V6n73ttRckI/AAAAAAAAAQM/YWPwkiS3B7w4j_1auuv3bqxvrgXSO1RCACL0B/w1033-h581-no/2016-08-09.jpg)
 
 #### Video Demo: 
 https://www.youtube.com/watch?v=_G2n6kHw8qo (IR Blaster + receiver  ) <br>
