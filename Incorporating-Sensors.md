@@ -19,6 +19,7 @@ Also if you play back the sound capture by the audio jack, you can hear differen
 <br>
 
 ## Piezo
+![](http://i.imgur.com/9AjLVM8.jpg)
 You can directly connect it between the mic and the ground of the TRRS and you can play or back via a speaker.
 <br>
 
