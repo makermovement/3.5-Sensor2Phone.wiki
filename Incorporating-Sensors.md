@@ -35,3 +35,5 @@ https://www.youtube.com/watch?v=-ZlnPVIiqlc
 Yes you can connect them too between mic and the ground. You might need an additional amplifier like an lm324 OP-AMP.
 <br>
 
+## IR Sensor
+
