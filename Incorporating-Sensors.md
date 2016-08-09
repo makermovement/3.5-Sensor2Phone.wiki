@@ -27,8 +27,8 @@ Or take the left,right and ground pins from the TRRS and affix it to two piezos.
 
 You can use these piezos as a bone conduction earphone as well. The amplitude will have to amplified using an op-amp such as LM324.
 #### Video demo : 
-https://www.youtube.com/watch?v=FaXbSpDBZsg
-https://www.youtube.com/watch?v=-ZlnPVIiqlc
+https://www.youtube.com/watch?v=FaXbSpDBZsg  <br>
+https://www.youtube.com/watch?v=-ZlnPVIiqlc (Bone conduction video)
 <br>
 
 ## ECG electrodes
