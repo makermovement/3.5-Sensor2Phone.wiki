@@ -26,6 +26,9 @@ You can connect the piezo between the mic and ground to use it as a mic. You can
 Or take the left,right and ground pins from the TRRS and affix it to two piezos. Now, if you play music the piezo acts like a stereo headphone.
 
 You can use these piezos as a bone conduction earphone as well. The amplitude will have to amplified using an op-amp such as LM324.
+#### Video demo : 
+https://www.youtube.com/watch?v=FaXbSpDBZsg
+https://www.youtube.com/watch?v=-ZlnPVIiqlc
 <br>
 
 ## ECG electrodes
