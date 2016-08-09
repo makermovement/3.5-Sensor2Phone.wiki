@@ -20,7 +20,12 @@ Also if you play back the sound capture by the audio jack, you can hear differen
 
 ## Piezo
 ![](http://i.imgur.com/9AjLVM8.jpg)
-You can directly connect it between the mic and the ground of the TRRS and you can play or back via a speaker.
+
+You can connect the piezo between the mic and ground to use it as a mic. You can attach it to instruments, your table, your vocal cords, just about anything and capture the vibration.
+
+Or take the left,right and ground pins from the TRRS and affix it to two piezos. Now, if you play music the piezo acts like a stereo headphone.
+
+You can use these piezos as a bone conduction earphone as well. The amplitude will have to amplified using an op-amp such as LM324.
 <br>
 
 ## ECG electrodes
