@@ -7,6 +7,8 @@ The setup is the same as that of the previous module
 When the two leads ( the ground and the mic ) are touched, the action emulates the pressing of the spacebar key on the keyboard. 
 This is accomplished by streaming the mic data on Python and using the kbd module to trigger the spacebar,
 This works on amplitude variation. When the two leads are touched, there is substantial spike in the amplitude due to the shorting and this spike is used to trigger the keyboard.
-Python Code: 
+
 <br>
-###Video Demo:	
+#### Video Demo:	
+https://www.youtube.com/watch?v=-Vu1ERWHpFk <br>
+https://www.youtube.com/watch?v=cHeST1v7Bck
