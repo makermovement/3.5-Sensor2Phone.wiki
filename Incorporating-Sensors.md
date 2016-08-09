@@ -3,7 +3,10 @@ Here we explore ways to use the TRRS pin of the audio jack to connect sensors to
 
 ## LDR
 It can be taken in via the astable mode of the timer circuit and the resistance variation is converted to frequency variation. In the same way you can measure any other resistance based measurements.
-<br>
+<br> 
+#### Video demo:
+https://www.youtube.com/watch?v=1rIB6d0d2kQ (LDR Watch) <br>
+
 
 ## Capacitance
 It can be measured either using the timer circuit or directly like the condenser mic.
@@ -26,6 +29,7 @@ You can connect the piezo between the mic and ground to use it as a mic. You can
 Or take the left,right and ground pins from the TRRS and affix it to two piezos. Now, if you play music the piezo acts like a stereo headphone.
 
 You can use these piezos as a bone conduction earphone as well. The amplitude will have to amplified using an op-amp such as LM324.
+![](https://lh6.googleusercontent.com/-0f-juO_szRU/V6n6Y5mrN1I/AAAAAAAAAP0/31F_t1gYOhgPW8cnQocFyVFgpNW3XS4KQCL0B/w879-h581-no/2016-08-09.jpg)
 #### Video demo : 
 https://www.youtube.com/watch?v=FaXbSpDBZsg  <br>
 https://www.youtube.com/watch?v=-ZlnPVIiqlc (Bone conduction video)
