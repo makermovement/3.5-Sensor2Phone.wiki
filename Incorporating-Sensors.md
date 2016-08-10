@@ -18,7 +18,9 @@ https://www.youtube.com/watch?v=1rIB6d0d2kQ (LDR Watch) <br>
 
 
 ## Capacitance
-It can be measured either using the timer circuit or directly like the condenser mic.
+It can be measured either using the timer circuit or directly like the condenser mic. <br>
+
+#### Video Demo :
 <br>
 
 ## Analog voltage
@@ -26,8 +28,11 @@ This can be given to the control voltage pin of the timer circuit. You can do an
 <br>
 
 ## Ultrasonic sensor
-Generate the trigger via astable timer circuit and take the echo directly into mic of the TRRS. The sound card differentiates the signal to remove any DC bias. So when you give a square wave, the positive edge acts like a positive impulse that can be seen in the time domain plot of the mic input. The negative edge acts as a negative impulse. The time between subsequent positive and negative impulses gives the pulse width that's directly proportional to the distance in case of the ultrasonic sensor.
+Generate the trigger via astable timer circuit and take the echo directly into mic of the TRRS. The sound card differentiates the signal to remove any DC bias. So when you give a square wave, the positive edge acts like a positive impulse that can be seen in the time domain plot of the mic input. <br>
+The negative edge acts as a negative impulse. The time between subsequent positive and negative impulses gives the pulse width that's directly proportional to the distance in case of the ultrasonic sensor.<br>
 Also if you play back the sound capture by the audio jack, you can hear difference in the sound for different distances.
+<br>
+#### Video Demo :
 <br>
 
 ## Piezo
