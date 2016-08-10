@@ -6,7 +6,8 @@ Lighting up an LED using the headphone jack is probably one of most easiest task
 
 The potential difference between the two terminals of the led is ~3V. If you want a brighter glowing led, you can use the OTG cable and connect the +5v of the usb to the led. ( Use adequate resistance value in series with the led in order to prevent any damage to the phone)
 
-###### Fun: If you play music through the headphone while the led is still connected, you would the witness to a scintillating display. The led would 'dance' to the music, since the potential difference is always constantly changing :D 
+##### Fun: 
+If you play music through the headphone while the led is still connected, you would the witness to a scintillating display. The led would 'dance' to the music, since the potential difference is always constantly changing :D 
 
 #### Video Demo :
 ## LDR
