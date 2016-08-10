@@ -68,7 +68,7 @@ https://www.youtube.com/watch?v=nkdH6YyFmIY (IR wireless music )<br>
 
 
 ## Vibration Motor
-
+![](http://i.imgur.com/vxqj52G.jpg)
 #### Video Demo:
 https://www.youtube.com/watch?v=UN8m3esGtu4 <br>
 
