@@ -43,9 +43,14 @@ https://www.youtube.com/watch?v=-ZlnPVIiqlc (Bone conduction video)
 
 ## ECG electrodes
 Yes you can connect them too between mic and the ground. You might need an additional amplifier like an lm324 OP-AMP.
+We were able to graphically plot the heartbeat.<br>
+![](http://i.imgur.com/7bYkaoc.png)
 <br>
 
 ## IR Sensor
+Nowadays most smart phones come with an IR blaster inbuilt. But nevertheless if you find yourself in a situation where you are not comfortable with the apparel, you can always make your own IR blaster by plugging the IR led/s with the left/right and the ground of the TRS/TRRS pin. <br>
+
+Now what you can also do is play music on your phone/laptop and that will get relayed on to the IR led. And by using a IR receiver you can capture it and listen to the music being blasted. A form of wireless music listening portal.
 
 ![](https://lh5.googleusercontent.com/-yJ3Nw5JtHBc/V6n73ttRckI/AAAAAAAAAQM/YWPwkiS3B7w4j_1auuv3bqxvrgXSO1RCACL0B/w1033-h581-no/2016-08-09.jpg)
 
