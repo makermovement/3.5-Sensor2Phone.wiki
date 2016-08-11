@@ -10,7 +10,7 @@ The potential difference between the two terminals of the led is ~3V. If you wan
 If you play music through the headphone while the led is still connected, you would the witness to a scintillating display. The led would 'dance' to the music, since the potential difference is always constantly changing :D 
 
 #### Video Demo :
-https://youtu.be/cTtJZpdyIJc ( LED + TRS )
+https://youtu.be/cTtJZpdyIJc ( LED + TRS ) <br>
 https://youtu.be/YUGdWVQlV_A ( Controlling the led intensity using volume control ) <br>
 
 ## LDR
