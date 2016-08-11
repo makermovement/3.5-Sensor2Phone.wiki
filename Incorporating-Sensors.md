@@ -10,6 +10,9 @@ The potential difference between the two terminals of the led is ~3V. If you wan
 If you play music through the headphone while the led is still connected, you would the witness to a scintillating display. The led would 'dance' to the music, since the potential difference is always constantly changing :D 
 
 #### Video Demo :
+https://youtu.be/cTtJZpdyIJc ( LED + TRS )
+https://youtu.be/YUGdWVQlV_A ( Controlling the led intensity using volume control ) <br>
+
 ## LDR
 It can be taken in via the astable mode of the timer circuit and the resistance variation is converted to frequency variation. In the same way you can measure any other resistance based measurements.
 <br> 
