@@ -10,7 +10,8 @@ Short the ground and the mic( in TRRS type ) / Left(or)right ( in TRS type ). Af
 Once the google voice opened up, we wanted to emulate the act of someone googling for something. YouTube has lots of videos of people using the Google voice like https://www.youtube.com/watch?v=2vT0AWDq3DE 
 The command “How is the weather today?” was sent from the Youtube video playing on the computer to the phone. And the phone was able to recognise it accurately.<br>
 #### Video demo: 
-https://drive.google.com/open?id=0B0EwDPHDyZ8Bbkp3cjJKOWxrRjA
+https://www.youtube.com/watch?v=ckAghxG3zl4 <br>
+https://www.youtube.com/watch?v=5gsmtXbZonM (Google Voice hack)
 <br>
 
 ![](http://i.imgur.com/O0iou7M.jpg)
@@ -21,7 +22,7 @@ Momentary shorting of the ground and the mic( in TRRS type ) / Left(or)right ( i
 One pulse in ‘t’ seconds. ( Single Click )
 <br>
 ###Video Demo:
-https://drive.google.com/open?id=0B0EwDPHDyZ8BT0g2UjNjY0NOMjQ
+https://www.youtube.com/watch?v=uH-r4Ma6FZE
 <br>
 
 ## Change song
@@ -30,13 +31,14 @@ In order to change the song, the same momentary shorting of the two terminals of
 Two pulses in ‘t’ seconds. ( Double click )
 <br>
 ###Video Demo: 
-https://drive.google.com/open?id=0B0EwDPHDyZ8BWTh4bjlXT1F4a0E
+https://www.youtube.com/watch?v=uH-r4Ma6FZE
 <br>
 
 ## Listen to Radio
 Open up the radio app that is a default in most phones. Plug in the TRS/TRRS. By using the human as an antenna or by virtue of the length of the wire the radio can be listened to.
 <br>
 ###Video Demo:
+https://www.youtube.com/watch?v=ZhabfYuGi0c
 <br>
 
 ## Change Volume and snap a photo
