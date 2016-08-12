@@ -5,7 +5,6 @@ In order to truly understand the headphone jack, we tried to emulate its existin
 <br>
 
 ## Open Google Voice <br>
-![](http://i.imgur.com/69ZLfDv.jpg) <br>
 Short the ground and the mic( in TRRS type ) / Left(or)right ( in TRS type ). After a second of the shorting the google voice opens up in the phone.<br>
 Once the google voice opened up, we wanted to emulate the act of someone googling for something. YouTube has lots of videos of people using the Google voice like https://www.youtube.com/watch?v=2vT0AWDq3DE 
 The command “How is the weather today?” was sent from the Youtube video playing on the computer to the phone. And the phone was able to recognise it accurately.<br>
@@ -15,7 +14,7 @@ https://www.youtube.com/watch?v=5gsmtXbZonM (Google Voice hack)
 <br>
 
 ![](http://i.imgur.com/O0iou7M.jpg)
-http://www.prophethacker.com/wp-content/uploads/2015/06/android-music.jpg
+![source]( http://www.prophethacker.com/wp-content/uploads/2015/06/android-music.jpg)
 ## Start / Stop Song
 Momentary shorting of the ground and the mic( in TRRS type ) / Left(or)right ( in TRS type ) starts and stops the music playing. 
 <br>
