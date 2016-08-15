@@ -15,7 +15,7 @@ https://www.youtube.com/watch?v=YUGdWVQlV_A ( Controlling the led intensity usin
 https://www.youtube.com/watch?v=ovgJ_4j0tjo ( TRRS + Drawdio + IR Sensor ) <br>
 
 ## LDR
-![](http://i.imgur.com/cdFYv6i.png)
+![](http://i.imgur.com/cdFYv6i.png) <br>
 It can be taken in via the astable mode of the timer circuit and the resistance variation is converted to frequency variation. In the same way you can measure any other resistance based measurements.
 <br> 
 #### Video demo:
@@ -37,8 +37,9 @@ Generate the trigger via astable timer circuit and take the echo directly into m
 The negative edge acts as a negative impulse. The time between subsequent positive and negative impulses gives the pulse width that's directly proportional to the distance in case of the ultrasonic sensor.<br>
 Also if you play back the sound capture by the audio jack, you can hear difference in the sound for different distances.
 <br>
-#### Video Demo :
-<br>
+#### Video Demo : <br>
+https://www.youtube.com/watch?v=EAgpK94NlVg ( TRRS + Ultrasonic sensor )
+<br> 
 
 ## Piezo
 ![](http://i.imgur.com/9AjLVM8.jpg)
