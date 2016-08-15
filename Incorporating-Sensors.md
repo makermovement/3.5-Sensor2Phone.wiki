@@ -15,6 +15,7 @@ https://www.youtube.com/watch?v=YUGdWVQlV_A ( Controlling the led intensity usin
 https://www.youtube.com/watch?v=ovgJ_4j0tjo ( TRRS + Drawdio + IR Sensor ) <br>
 
 ## LDR
+![](http://i.imgur.com/cdFYv6i.png)
 It can be taken in via the astable mode of the timer circuit and the resistance variation is converted to frequency variation. In the same way you can measure any other resistance based measurements.
 <br> 
 #### Video demo:
