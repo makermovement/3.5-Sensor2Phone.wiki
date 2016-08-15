@@ -12,6 +12,7 @@ If you play music through the headphone while the led is still connected, you wo
 #### Video Demo :
 https://youtu.be/cTtJZpdyIJc ( LED + TRS ) <br>
 https://youtu.be/YUGdWVQlV_A ( Controlling the led intensity using volume control ) <br>
+https://www.youtube.com/watch?v=ovgJ_4j0tjo ( TRRS + Drawdio + IR Sensor ) <br>
 
 ## LDR
 It can be taken in via the astable mode of the timer circuit and the resistance variation is converted to frequency variation. In the same way you can measure any other resistance based measurements.
