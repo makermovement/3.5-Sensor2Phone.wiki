@@ -1,12 +1,18 @@
 There is lots more than that meets the eye in the headphone jack that we regard as quotidian. In this page, we shall perform a biopsy of the 3.5mm headphone jack and as a result help you understand what goes behind it.
+<br>
+There are essentially two main types of headphone jacks namely the TRS and the TRRS. 
 
+                                TRS-type headphone jack
 ![](https://upload.wikimedia.org/wikipedia/commons/1/16/TRS_connector.JPG) 
 PC : Abhishek727Abhishek Mishra
 
+                                TRRS-type headphone jack
 ![](https://upload.wikimedia.org/wikipedia/commons/3/3b/3.5mm.jpg)
 
  PC: Imaadwhd
 
+<br>
+The TRRS(Tip-Ring-Ring-Sleeve) has four slots - one for Left,Right,Mic and the Ground, whereas the TRS has three - Left, Right and Ground.
 ![](http://i.imgur.com/ZhKDTo4.png) 
 
 
