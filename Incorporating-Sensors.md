@@ -21,6 +21,10 @@ It can be taken in via the astable mode of the timer circuit and the resistance 
 #### Video demo:
 https://www.youtube.com/watch?v=1rIB6d0d2kQ (LDR Watch) <br>
 
+## Resistance
+#### Video Demo:
+https://www.youtube.com/watch?v=a69deueq3rg ( Measuring Resistance using headphone jack + drawdio )
+<br>
 
 ## Capacitance
 It can be measured either using the timer circuit or directly like the condenser mic. <br>
