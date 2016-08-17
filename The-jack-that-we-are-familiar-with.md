@@ -13,7 +13,6 @@ https://www.youtube.com/watch?v=ckAghxG3zl4 <br>
 https://www.youtube.com/watch?v=5gsmtXbZonM (Google Voice hack)
 <br>
 
-![source]( http://www.prophethacker.com/wp-content/uploads/2015/06/android-music.jpg)
 ## Start / Stop Song
 Momentary shorting of the ground and the mic( in TRRS type ) / Left(or)right ( in TRS type ) starts and stops the music playing. 
 <br>
@@ -51,3 +50,6 @@ Later, we referred to the Android documentation to find the inclusion of many re
 <br>
                                     Wired audio headset specification
  
+
+## Compilation Video : 
+https://www.youtube.com/watch?v=lCiIJssDHII 
