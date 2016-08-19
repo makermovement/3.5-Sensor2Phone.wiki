@@ -20,6 +20,9 @@ It can be taken in via the astable mode of the timer circuit and the resistance 
 <br> 
 #### Video demo:
 https://www.youtube.com/watch?v=1rIB6d0d2kQ (LDR Watch) <br>
+https://www.youtube.com/watch?v=-EW1IOBxxls (LDR Slider) <br>
+https://www.youtube.com/watch?v=fCYbdLSlIw8 (LDR + Drawdio ) <br>
+
 
 ## Resistance
 #### Video Demo:
