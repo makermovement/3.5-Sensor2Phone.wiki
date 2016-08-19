@@ -68,10 +68,13 @@ https://www.youtube.com/watch?v=-ZlnPVIiqlc (Bone conduction video)
 
 ## ECG electrodes
 ![](http://i.imgur.com/yma0rGE.jpg?2)
+<br>
 Yes you can connect them too between mic and the ground. You might need an additional amplifier like an lm324 OP-AMP.<br>
 We were able to graphically plot the heartbeat. The heart beat was surprisingly distinguishable into p-waves,t-waves and the QRS interval. <br>
 There are a lot of projects that are currently in progress based on this. We will keep you updated.
 <br>
+
+
 ![](http://i.imgur.com/7bYkaoc.png)
 <br>
 
