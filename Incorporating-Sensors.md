@@ -91,7 +91,7 @@ https://www.youtube.com/watch?v=nkdH6YyFmIY (IR wireless music )<br>
 
 
 ## Vibration Motor
-![](http://i.imgur.com/vxqj52G.jpg)<br>
+![](http://i.imgur.com/vxqj52G.jpg?1)<br>
 Procuring button sized vibration motors were the ultimate challenge. But once that was resolved, the motor was connected between the L/R of the jack and the ground. It helps to have a amplifier to intensify the vibrations.
 <br>
 One could use Audacity to produce square waves of desired frequency in order to control the motors. 
