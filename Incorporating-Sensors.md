@@ -1,4 +1,4 @@
-Here we explore ways to use the TRRS pin of the audio jack to connect sensors to the phone.
+Here we explore ways to use the TRRS/TRS pin of the audio jack to connect sensors to the phone.
 <br>
 ## LED 
 ![](https://lh5.googleusercontent.com/-kd0an8q07pw/V6n8ea3cjOI/AAAAAAAAAQI/tmx2coGhUdQLhqZzULTLBg9EdZ5v5duqwCL0B/w1033-h581-no/2016-08-09.jpg)
@@ -81,7 +81,15 @@ https://www.youtube.com/watch?v=nkdH6YyFmIY (IR wireless music )<br>
 
 
 ## Vibration Motor
-![](http://i.imgur.com/vxqj52G.jpg)
+![](http://i.imgur.com/vxqj52G.jpg)<br>
+Procuring button sized vibration motors were the ultimate challenge. But once that was resolved, the motor was connected between the L/R of the jack and the ground. It helps to have a amplifier to intensify the vibrations.
+<br>
+One could use Audacity to produce square waves of desired frequency in order to control the motors. 
+<br>
+##### Fun:
+One of the weirdest but yet satisfying experience with the vibration motor is when you connect the vibration motor through the audio jack without any amplifier. You can hear the music being played through the vibration motor. The motors seems to be dancing to the music being played. 
+<br>
+We tried so hard to capture the phenomenon but the sound was too feeble to be picked up. That shouldn't stop you from giving it a shot.
 #### Video Demo:
 https://www.youtube.com/watch?v=UN8m3esGtu4 <br>
 
