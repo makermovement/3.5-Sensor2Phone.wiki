@@ -1,6 +1,6 @@
 ## Compilation Videos
 [Hacking the headphone jack](https://www.youtube.com/watch?v=lCiIJssDHII)<br>
-[Hacking the piezo and the 3.5 mm jack](https://www.youtube.com/watch?v=HLSse2K5MVE)
+[Hacking the piezo and the 3.5 mm jack](https://www.youtube.com/watch?v=HLSse2K5MVE) <br>
 [What can you do with a headphone jack and a drawdio circuit? (#1)](https://www.youtube.com/watch?v=Vj2HC_vZ4R8)<br>
 
 ## Videos ( by topic )
