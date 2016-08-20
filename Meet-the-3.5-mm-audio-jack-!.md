@@ -17,6 +17,6 @@ The TRRS(Tip-Ring-Ring-Sleeve) has four slots - one for Left,Right,Mic and the G
 
 PC: http://4.bp.blogspot.com/-meXiJCboiuo/UzgNlQhYCaI/AAAAAAAAAG4/uwfKSf3hmqk/s1600/TRRSConnector3-1.png
 
-We found it extremely easier to go ahead with the operation after we bought the TRRS/TRS jack from the shop and directly solder onto them. Or if one has abundant jacks at home, one could solder them at home. <br>
+We found it extremely easier to go ahead with the operation after we bought the TRRS/TRS jack from the shop and directly solder onto them. Or if one has abundant jacks at home, one could solder them, but be careful whilst soldering the wires coated with plastic. The fumes emanating from them could be harmful. <br>
 #### Note
 While trying to use old headphone jacks, just strip off the wire at some point and solder jumper wires on them. Do not try to break open the jack, they are usually glued together with resins and you would waste a jack as a result. Get a new one or solder the wires on the headphone not the jack. <br>
