@@ -10,5 +10,5 @@ The spike also corresponds to a distinct frequency which can be used to trigger 
 
 <br>
 #### Video Demo:	
-https://www.youtube.com/watch?v=-Vu1ERWHpFk <br>
-https://www.youtube.com/watch?v=cHeST1v7Bck
+https://www.youtube.com/watch?v=-Vu1ERWHpFk ( Games with Touch )<br>
+https://www.youtube.com/watch?v=cHeST1v7Bck ( Violin based one button games )
