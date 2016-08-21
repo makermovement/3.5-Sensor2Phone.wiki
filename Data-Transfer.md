@@ -6,8 +6,10 @@ The data transfer is dependent on the fps of the audio played at. For all trials
 <br><br>
 ![](http://i.imgur.com/0WQhggX.jpg) <br>
 ####Trial file specs
-File Size : 1Mb
-File Type : Image (.jpg )
-Time taken for transfer : 0:25 
-Fps : 44100
+File Size : 1Mb <br>
+File Type : Image (.jpg ) <br>
+Time taken for transfer : 0:25  <br>
+Fps : 44100 <br>
+
+It is to be noted that the transfer rate is dependent on the FPS, ergo more the frame rate faster the data trasnfer. With a fps of 88200 it would take merely ~12 seconds for the transfer of 1Mb. 
 <br>
