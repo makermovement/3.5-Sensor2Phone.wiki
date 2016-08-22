@@ -2,9 +2,9 @@ Here we explore ways to use the TRRS/TRS pin of the audio jack to connect sensor
 <br>
 ## LED 
 ![](https://lh5.googleusercontent.com/-kd0an8q07pw/V6n8ea3cjOI/AAAAAAAAAQI/tmx2coGhUdQLhqZzULTLBg9EdZ5v5duqwCL0B/w1033-h581-no/2016-08-09.jpg)
-Lighting up an LED using the headphone jack is probably one of most easiest tasks. Take the left/right of the TRRS pin and connect it to the shorter end of the LED. Take the ground and connect it to the longer end of the led and you are good to go ! :)
+Lighting up an LED using the headphone jack is probably one of most easiest tasks. Take the left/right of the TRRS pin and connect it to the shorter end of the LED. Take the ground and connect it to the longer end of the led and you are good to go ! :)(The polarity does not really matter for this since all you can get out of audio jack is just AC).
 
-The potential difference between the two terminals of the led is ~3V. If you want a brighter glowing led, you can use the OTG cable and connect the +5v of the usb to the led. ( Use adequate resistance value in series with the led in order to prevent any damage to the phone)
+The potential difference between the two terminals of the led is ~3V (AC). If you want a brighter glowing led, you can use the OTG cable and connect the +5v (DC) of the usb to the led. ( Use adequate resistance value in series with the led in order to prevent any damage to the phone)
 
 ##### Fun: 
 If you play music through the headphone while the led is still connected, you would be the witness to a scintillating display. The led would 'dance' to the music, since the potential difference is always constantly changing :D 
@@ -38,7 +38,7 @@ It can be measured either using the timer circuit or directly like the condenser
 <br>
 
 ## Analog voltage
-This can be given to the control voltage pin of the timer circuit. You can do analog temperature measurement.
+This can be given to the control voltage pin of the timer circuit. You can do analog temperature measurement or even analog accelerometer measurement.
 <br>
 
 ## Ultrasonic sensor
