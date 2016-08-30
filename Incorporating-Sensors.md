@@ -73,6 +73,8 @@ Yes you can connect them too between mic and the ground. You might need an addit
 We were able to graphically plot the heartbeat. The heart beat was surprisingly distinguishable into p-waves,t-waves and the QRS interval. <br>
 There are a lot of projects that are currently in progress based on this. We will keep you updated.
 <br>
+#### Video demo:
+https://youtu.be/anCOX0meW8A ( TRRS + ECG electrode ) <br> 
 
 
 ![](http://i.imgur.com/7bYkaoc.png)
