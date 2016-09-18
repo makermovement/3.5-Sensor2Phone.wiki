@@ -84,13 +84,16 @@ https://youtu.be/anCOX0meW8A ( TRRS + ECG electrode ) <br>
 Nowadays most smart phones come with an IR blaster inbuilt. But nevertheless if you find yourself in a situation where you are not comfortable with the apparel, you can always make your own IR blaster by plugging the IR led/s with the left/right and the ground of the TRS/TRRS pin. <br>
 
 Now what you can also do is play music on your phone/laptop and that will get relayed on to the IR led. And by using a IR receiver you can capture it and listen to the music being blasted. A form of wireless music listening portal.
+<br>
+This opens up a plethora of applications. For instance, an audible proximity sensor. How cool is that! able to sense the obstacle based on the frequency that you hear.. It would be like a sense indeed..
 
 ![](https://lh5.googleusercontent.com/-yJ3Nw5JtHBc/V6n73ttRckI/AAAAAAAAAQM/YWPwkiS3B7w4j_1auuv3bqxvrgXSO1RCACL0B/w1033-h581-no/2016-08-09.jpg)
 
 #### Video Demo: 
 https://www.youtube.com/watch?v=_G2n6kHw8qo (IR Blaster + receiver  ) <br>
-https://www.youtube.com/watch?v=nkdH6YyFmIY (IR wireless music )<br>
-
+https://www.youtube.com/watch?v=nkdH6YyFmIY (IR wireless music (#1) )<br>
+https://youtu.be/Y0wzwoucy5w ( IR wireless music (#2) ) <br>
+( IR audible proximity sensor )<br>
 
 ## Vibration Motor
 ![](http://i.imgur.com/vxqj52G.jpg?1)<br>
